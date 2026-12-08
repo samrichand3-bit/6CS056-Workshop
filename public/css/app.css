@@ -29,6 +29,7 @@ th, td { border: 1px solid #cccccc; padding: 8px; text-align: left; }
 .form-group label { display: block; margin-bottom: 4px; }
 
 .form-group input[type="text"],
+.form-group input[type="search"],
 .form-group input[type="email"],
 .form-group input[type="date"],
 .form-group input[type="number"],
@@ -40,3 +41,24 @@ th, td { border: 1px solid #cccccc; padding: 8px; text-align: left; }
 .error { color: #c5221f; font-size: 14px; margin: 4px 0 0; }
 
 .inline-form { display: inline; }
+
+#course-search,
+#student-search {
+    box-sizing: border-box;
+}
+
+.search-box {
+    margin-top: 1rem;
+}
+
+#student-pagination {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
